@@ -1,4 +1,4 @@
-### Ordering
+### Coin Trade
 
 1. Interface description: ordering (successful or not needs to be queried by the value in data)
 
