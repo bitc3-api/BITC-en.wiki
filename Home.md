@@ -22,7 +22,7 @@ BITC provides users with a simple and powerful development tool to help users qu
 * [My History Trade](My-History-Trade)<br>
 * [Coin Trade](Coin-Trade)<br>
 * [Cancel Current order](Cancel-Current-order)<br>
-* [Cheack If Order Acceptect](Cheack-If-Order-Acceptect<br>
+* [Cheack If Order Acceptect](Cheack-If-Order-Acceptect)<br>
 ***
 
 If you have any problems using the API, please contact us at https://www.bitc3.com.
