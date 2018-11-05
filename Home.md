@@ -9,7 +9,7 @@ BITC provides users with a simple and powerful development tool to help users qu
 * [Code Error Description](Code-Error-Description)<br>
 * [Common Parameter Description](Common-Parameter)<br>
 **Market API**
-* [Trade Pair List](Currency-Pair-in-Market-Table)<br>
+* [Trade Pair List](Trade-Pair-List)<br>
 * [Order Record](Delegation-Record)<br>
 * [Latest Trade Data](latest-deal)<br>
 * [K Line Data](K-line-graph-data)<br>
