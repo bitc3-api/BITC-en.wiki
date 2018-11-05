@@ -1,4 +1,4 @@
-### Currency pair quote list (obtain market data)
+### Trade Pair List (obtain market data)
 
 1. Interface Description: Market currency pair and its quotation related information display
 
