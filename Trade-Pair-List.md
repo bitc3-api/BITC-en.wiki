@@ -90,7 +90,7 @@
 }
 ```
 
-### Get the currency pair quote
+### Trade Pair
 
 1. Request Description: Get quote information for a certain currency pair in the market
 
