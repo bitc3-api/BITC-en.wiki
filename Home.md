@@ -14,8 +14,8 @@ BITC provides users with a simple and powerful development tool to help users qu
 * [Latest Trade Data](latest-deal)<br>
 * [K Line Data](K-line-graph-data)<br>
 **Asset API**
-* [all Coin Assets](Query-Coin-Assets)<br>
-* [current Trade Pair Assets](Current-Assets)<br>
+* [All Coin Assets](Query-Coin-Assets)<br>
+* [Current Trade Pair Assets](Current-Assets)<br>
 **Transaction API**
 * [My current Orders](my-current-commission)<br>
 * [My History Orders](My-History-Entrustment)<br>
