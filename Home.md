@@ -1,6 +1,6 @@
-#BITC Trading API Introduction
+# BITC Trading API Introduction                                                                   _[Switch Chinese](BITC)_
 
-BITC provides users with a simple and powerful development tool to help users quickly and efficiently integrate BITC-related functions into their own applications. The purpose of this document is to help users quickly understand and get started with the API provided by BITC.
+BITC provides users with a simple and powerful development tool to help users quickly and efficiently integrate BITC-related functions into their own applications. The purpose of this document is to help users quickly understand and get started with the API provided by BITC.# 
 
 ### Introduction to HTTP API
 * [API call description (must read)](API-call-description-(must-read))<br>
