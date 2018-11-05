@@ -1,4 +1,4 @@
-### Query order status
+### Cheack If Order Acceptect
 
 1. Interface description: According to the information (order id) returned when the order is placed, the user corresponding order information is obtained. If there is data in the data, the query is successful.
 
