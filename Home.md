@@ -3,8 +3,8 @@
 BITC provides users with a simple and powerful development tool to help users quickly and efficiently integrate BITC-related functions into their own applications. The purpose of this document is to help users quickly understand and get started with the API provided by BITC.
 
 ### Introduction to HTTP API
-* [API call description (must read)](API call description (must read))<br>
-* [Code Error Description] (Code Error Description)<br>
+* [API call description (must read)]( call description (must read))<br>
+* [Code Error Description](Code Error Description)<br>
 * [Common Parameter Description] (Common Parameter)<br>
 **Market API**
 * [Currency Pair Quote List] (Currency Pair in Market Table)<br>
