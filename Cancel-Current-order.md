@@ -1,4 +1,4 @@
-### Withdrawal
+### Cancel Current order
 
 1. Interface Description: Cancel the order for currency transactions
 
