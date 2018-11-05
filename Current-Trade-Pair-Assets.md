@@ -1,4 +1,4 @@
-### Current assets
+### Current Trade Pair Assets
 
 1. Request Description: Get real-time data of current assets
 
