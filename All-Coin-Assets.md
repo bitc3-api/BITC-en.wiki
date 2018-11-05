@@ -1,4 +1,4 @@
-### Coin asset
+### All Coin Assets
 
 1. Interface Description: Get real-time data on coin wallet assets
 
