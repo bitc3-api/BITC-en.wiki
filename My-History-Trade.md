@@ -1,4 +1,4 @@
-### My historical transaction
+### My History Trade
 
 1. Request Description: Get real-time data of my historical transactions
 
