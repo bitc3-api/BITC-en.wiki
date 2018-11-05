@@ -12,8 +12,8 @@
 | :--- | :--- | :--- | :--- |
 |start|integer|not necessarily lose|page load, default 0|
 |limit|Integer|Non-transfer|How many data per page, default 10|
-|currencyName|String|Non-transfer|Currency pair name, for example: ETH_BTC|
-|status|string|not necessarily lose|order status|
+|currencyName|String|yes|Currency pair name, for example: ETH_BTC|
+|status|int|yes|order status，0-Pending order, 1-part transaction|
 
 5. Return value description:
 
