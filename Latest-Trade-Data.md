@@ -1,4 +1,4 @@
-### Latest Deal
+### Latest Trade Data
 
 1. Interface Description: Get my latest transaction real-time data
 
