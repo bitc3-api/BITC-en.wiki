@@ -15,7 +15,14 @@
 |currencyName|String|yes|Currency pair name, for example: ETH_BTC|
 |status|int|yes|order status，0-Pending order, 1-part transaction|
 
-5. Return value description:
+5.Request example
+````
+# request
+  POST https://api.bitc3.com/api/w/orders/entrust/presents
+  Header version:01
+  #Body access_token=d1a77011-988b-4dd0-8443-dc0345713679&start=0&limit=10&currencyName=ETH_BTC&status=1
+````
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -37,14 +44,9 @@
 |navigatePages|Integer|Navigation Page Numbers|
 |navigatepageNums|Array|All Navigation Page Numbers|
 
-6. Example:
+7. Response Example:
 
 ```
-# request
-  POST https://api.bitc3.com/api/w/orders/entrust/presents
-  Header version:01
-  #Body access_token=d1a77011-988b-4dd0-8443-dc0345713679&start=0&limit=10&currencyName=ETH_BTC&status=1
-
 # response
 {
   "success": true,
