@@ -12,7 +12,14 @@
 | :--- | :--- | :--- | :--- |
 |orderId|Integer|Must enter|Order number of order to be revoked|
 
-5. Return value description:
+5. Request example
+````
+# request
+POST https://api.bitc3.com/api/w/orders/cancel
+Header version:01
+Body access_token=d1a77011-988b-4dd0-8443-dc0345713679&orderId=1
+````
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -20,14 +27,9 @@
 |ret|string|corresponding code|
 |msg| string | prompt information|
 
-6. Example:
+7. Response Example:
 
 ```
-# request
-POST https://api.bitc3.com/api/w/orders/cancel
-Header version:01
-Body access_token=d1a77011-988b-4dd0-8443-dc0345713679&orderId=1
-
 # response
 {
    "success": true,
