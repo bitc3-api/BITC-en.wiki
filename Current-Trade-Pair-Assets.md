@@ -27,7 +27,7 @@
 
 ```
 # request
-  POST https://www.bitc3.com/api/w/assets/present/ETH_BTC
+  POST https://api.bitc3.com/api/w/assets/present/ETH_BTC
   Headers  version=01
   Body     access_token=d1a77011-988b-4dd0-8443-dc0345713679
 
