@@ -3,8 +3,7 @@
 
 ### Introduction To HTTP API
 * [API Call Description (must read)](API-call-description-(must-read))<br>
-* [Code Error Description](Code-Error-Description)<br>
-* [Common Parameter Description](Common-Parameter)<br>
+* [Public statement](Public-statement)<br>
 **Market API**
 * [Trade Pair List](Trade-Pair-List)<br>
 * [Order Record](Order-Record)<br>
