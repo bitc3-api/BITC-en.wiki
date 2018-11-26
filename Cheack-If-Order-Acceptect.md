@@ -33,7 +33,7 @@
 
 ```
 #request
-  POST https://api.5iquant.org/api/w/orders/state
+  POST https://api.bitc3.com/api/w/orders/state
   Headers version:01
   Body access_token=d1a77011-988b-4dd0-8443-dc0345713679&id=f3911234a0f294690f53263d
 #response
