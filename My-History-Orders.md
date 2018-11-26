@@ -15,7 +15,14 @@
 |currencyName|string|not necessarily lose|default query all currency pairs|
 |status|string|must|order status, revocation: -1, full transaction 2|
 
-5. Return value description:
+5. Request example
+````
+#request
+  POST https://api.bitc3.com/api/w/orders/entrust/histories
+  Headers: version=01
+  Body:access_token=d1a77011-988b-4dd0-8443-dc0345713679&start=0&limit=10&currencyName=ETH_BTC&status=2
+````
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -37,14 +44,9 @@
 |navigatePages|Integer|Navigation Page Numbers|
 |navigatepageNums|Array|All Navigation Page Numbers|
 
-6. Example:
+7. Response Example:
 
 ```
-#request
-  POST https://api.bitc3.com/api/w/orders/entrust/histories
-  Headers: version=01
-  Body:access_token=d1a77011-988b-4dd0-8443-dc0345713679&start=0&limit=10&currencyName=ETH_BTC&status=2
-
 #response
 {
   "success": true,
