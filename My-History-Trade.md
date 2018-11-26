@@ -14,7 +14,14 @@
 |limit|Number|Non-transfer|How many data per page, default 10|
 |currencyName|string|must|currency name|
 
-5. Return value description:
+5. Request example
+````
+# request
+  POST https://api.bitc3.com/api/w/orders/histories
+  Header version:01
+  Body   access_token=d1a77011-988b-4dd0-8443-dc0345713679&start=0&limit=10&currencyName=ETH_BTC
+````
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -34,14 +41,9 @@
 |turnover|string|transaction amount|
 |nowTime|13-bit timestamp|transaction time|
 
-6. Example:
+7. Response Example:
 
 ```
-# request
-  POST https://api.bitc3.com/api/w/orders/histories
-  Header version:01
-  Body   access_token=d1a77011-988b-4dd0-8443-dc0345713679&start=0&limit=10&currencyName=ETH_BTC
-
 # response
 {
 "success": true,
