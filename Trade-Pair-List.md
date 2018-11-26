@@ -96,7 +96,7 @@
 
 2. Request Type: POST
 
-3. Request address: http://localhost:8080/api/w/markets/quote
+3. Request address: /api/w/markets/quote
 
 4. Request parameters:
 
