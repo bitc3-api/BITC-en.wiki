@@ -28,7 +28,7 @@
 6. Example:
 ```
 # request
-  POST https://www.bitc3.com/api/w/orders/depth/ETH_BTC
+  POST https://api.bitc3.com/api/w/orders/depth/ETH_BTC
   Headers: version:01
 ```
 ```
