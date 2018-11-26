@@ -11,7 +11,14 @@
 | Name | Type | Requirements | Description |
 | :--- | :--- | :--- | :--- |
 
-5. Return value description:
+5. Request example
+````
+# request
+  POST https://api.bitc3.com/api/w/assets/coin
+  Headers version=01
+  Body access_token=d1a77011-988b-4dd0-8443-dc0345713679
+````
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -27,14 +34,9 @@
 |USD|String|The total assets of the wallet are converted into US dollars|
 |CNY|String|The total assets of the wallet are converted into US dollars|
 
-6. Example:
+6. Response Example:
 
 ```
-# request
-  POST https://api.bitc3.com/api/w/assets/coin
-  Headers version=01
-  Body access_token=d1a77011-988b-4dd0-8443-dc0345713679
-
 # response
 {
     "success": true,
