@@ -15,7 +15,14 @@
 | type|string|must|transaction type, buy (buy) sell (sell)|
 | currencyName|String|Must | Currency Pair Name|
 
-5. Return value description:
+5. Request example
+````
+# request
+POST https://api.bitc3.com/api/w/orders/trade
+Header version:01
+Body   access_token=d1a77011-988b-4dd0-8443-dc0345713679&currencyName=ETH_BTC&num=2&price=200&type=buy
+````
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -24,14 +31,9 @@
 |msg| string | prompt information|
 |data| string |Query condition as interface "order status"|
 
-6. Example:
+7. Response Example:
 
 ```
-# request
-POST https://api.bitc3.com/api/w/orders/trade
-Header version:01
-Body   access_token=d1a77011-988b-4dd0-8443-dc0345713679&currencyName=ETH_BTC&num=2&price=200&type=buy
-
 # response
 {
   "success": true,
