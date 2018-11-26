@@ -15,7 +15,15 @@
 |from |10-bit timestamp|must enter|start time|
 |to |10-bit timestamp|must enter|end time|
 
-5. Return value description:
+5. Request example
+````
+# request
+POST https://api.bitc3.com/api/w/markets/kLine
+Header version:01
+Body symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400
+````
+
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -30,13 +38,9 @@
 |v|array|volume|
 |nextTime|String|Time of the next K-line column If there is no data during the request, the status code is no_data|
 
-6. Example:
+7. Response Example:
 
 ```
-# request
-POST https://api.bitc3.com/api/w/markets/kLine
-Header version:01
-Body symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400
 # response
 {
   "s": "ok",
