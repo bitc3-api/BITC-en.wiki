@@ -11,7 +11,14 @@
 | Name | Type | Must lose | Description|
 | :--- | :--- | :--- | :--- |
 
-5. Return value description:
+5. Request example
+````
+# request
+  POST https://api.bitc3.com/api/w/markets/quotes
+  Headers: version=01
+  Body:
+````
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -34,13 +41,8 @@
 | minSellFee| String | Minimum Selling Fee |
 | volumeCoin24Hour| String | 24H Turnover |
 
-6. Example:
+7.Response Example:
 ```
-# request
-  POST https://api.bitc3.com/api/w/markets/quotes
-  Headers: version=01
-  Body:
-
 # response
 {
   "success": true,
@@ -104,7 +106,15 @@
 | :--- | :--- | :--- | :--- |
 | currencyName | String | Yes | Currency Pair Name |
 
-5. Return value description:
+5. Request example
+````
+# request
+  POST https://api.bitc3.com/api/w/markets/quote
+  Headers: version=01
+  Body:currencyName=ETH_BTC
+````
+
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -122,13 +132,9 @@
 | latestPriceUSD| String | Latest Deal (USD)|
 | latestPriceCNY| String | Latest Deal (RMB)|
 
-6. Example:
+7. Response Example:
 
 ```
-# request
-  POST https://api.bitc3.com/api/w/markets/quote
-  Headers: version=01
-  Body:currencyName=ETH_BTC
 # response
 {
   "success": true,
