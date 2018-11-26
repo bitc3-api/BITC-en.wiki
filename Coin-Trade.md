@@ -28,7 +28,7 @@
 
 ```
 # request
-POST https://www.bitc3.com/api/w/orders/trade
+POST https://api.bitc3.com/api/w/orders/trade
 Header version:01
 Body   access_token=d1a77011-988b-4dd0-8443-dc0345713679&currencyName=ETH_BTC&num=2&price=200&type=buy
 
