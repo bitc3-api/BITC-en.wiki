@@ -12,7 +12,15 @@
 | :--- | :--- | :--- | :--- |
 |id|string|must|order id, can be returned through the order interface|
 
-5. Return value description:
+5. Request example
+````
+# request
+  POST https://api.bitc3.com/api/w/orders/state
+  Headers version:01
+  Body access_token=d1a77011-988b-4dd0-8443-dc0345713679&id=f3911234a0f294690f53263d
+````
+
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -29,13 +37,8 @@
 |closing|string|currency rate|
 |addTime|13 bit timestamp|delegation time|
 
-6. Example:
-
-```
-#request
-  POST https://api.bitc3.com/api/w/orders/state
-  Headers version:01
-  Body access_token=d1a77011-988b-4dd0-8443-dc0345713679&id=f3911234a0f294690f53263d
+7. Response  Example:
+````
 #response
 {
     "success": true,
@@ -52,4 +55,4 @@
         "type": "buy",
     }
 }
-```
+````
