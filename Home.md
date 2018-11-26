@@ -6,7 +6,7 @@ BITC provides users with a simple and powerful development tool to help users qu
 
 ### API Description
 * [API Call Description (must read)](API-call-description-(must-read))<br>
-* [Public statement](Public-statement)<br>
+* [Public Statement](Public-statement)<br>
 * Interface list
 
   | 接口| 说明|
