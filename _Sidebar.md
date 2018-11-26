@@ -1,18 +1,16 @@
 ### _[Chinese](https://github.com/bitc3-api/BITC/wiki)_    
 ### _[English](https://github.com/bitc3-api/BITC-en/wiki)_
 
-### Introduction To HTTP API
+### API Description
 * [API Call Description (must read)](API-call-description-(must-read))<br>
-* [Public statement](Public-statement)<br>
-**Market API**
+* [Public Statement](Public-statement)<br>
+### Interfaces
 * [Trade Pair List](Trade-Pair-List)<br>
 * [Order Record](Order-Record)<br>
 * [Latest Trade Data](Latest-Trade-Data)<br>
 * [K Line Data](K-line-graph-data)<br>
-**Asset API**
 * [All Coin Assets](All-Coin-Assets)<br>
 * [Current Trade Pair Assets](Current-Trade-Pair-Assets)<br>
-**Transaction API**
 * [My Current Orders](My-current-Orders)<br>
 * [My History Orders](My-History-Orders)<br>
 * [My History Trade](My-History-Trade)<br>
