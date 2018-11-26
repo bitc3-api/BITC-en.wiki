@@ -29,7 +29,7 @@
 
 ```
 # request
-   POST https://www.bitc3.com/api/w/markets/deals/ETH_BTC
+   POST https://api.bitc3.com/api/w/markets/deals/ETH_BTC
    Header version:01
 # response
 {
