@@ -12,7 +12,13 @@
 | :--- | :--- | :--- | :--- |
 | ${path}| String | Must be Transmitted | Currency Pair Name (Example: ETH_BTC) |
 
-5. Return value description:
+5. Request example
+````
+# request
+   POST https://api.bitc3.com/api/w/markets/deals/ETH_BTC
+   Header version:01
+````
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -25,12 +31,8 @@
 |num|string|quantity|
 |type|string|type buy (buy) sell (sell)|
 
-   6. Example:
-
+7. Response Example:
 ```
-# request
-   POST https://api.bitc3.com/api/w/markets/deals/ETH_BTC
-   Header version:01
 # response
 {
    "success": true,
@@ -38,11 +40,11 @@
    "msg":"",
    "data":[
      {
-"addTime": "18:08:35",
-"money": "0.536317",
-"price": "1.536725",
-"num": "0.349",
-"type": "buy"
+      "addTime": "18:08:35",
+      "money": "0.536317",
+      "price": "1.536725",
+      "num": "0.349",
+      "type": "buy"
      }
    ]
 ｝
