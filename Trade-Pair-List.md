@@ -37,7 +37,7 @@
 6. Example:
 ```
 # request
-  POST https://www.bitc3.com/api/w/markets/quotes
+  POST https://api.bitc3.com/api/w/markets/quotes
   Headers: version=01
   Body:
 
@@ -126,7 +126,7 @@
 
 ```
 # request
-  POST https://www.bitc3.com/api/w/markets/quote
+  POST https://api.bitc3.com/api/w/markets/quote
   Headers: version=01
   Body:currencyName=ETH_BTC
 # response
