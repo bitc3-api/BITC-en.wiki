@@ -1,6 +1,6 @@
 ### public parameter
 
-1. Description: All API interfaces of BITC need to carry public request parameters. The interface in the market does not need access_token.
+1. Description: All API interfaces of BITC need to carry common request parameters and access_token parameters when user privileges are required. Details are shown in the specific example.
 
 2. Type: POST
 
