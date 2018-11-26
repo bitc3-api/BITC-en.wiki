@@ -34,7 +34,7 @@
 |USD|String|The total assets of the wallet are converted into US dollars|
 |CNY|String|The total assets of the wallet are converted into US dollars|
 
-6. Response Example:
+7. Response Example:
 
 ```
 # response
