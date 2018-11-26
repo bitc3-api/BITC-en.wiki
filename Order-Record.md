@@ -12,7 +12,13 @@
 | :--- | :--- | :--- | :--- |
 |${path}|String Type|Must | Currency Pair Name (ETH_BTC)|
 
-5. Return value description:
+5. Request example
+```
+# request
+  POST https://api.bitc3.com/api/w/orders/depth/ETH_BTC
+  Headers: version:01
+```
+6. Return value description:
 
 | Name | Type | Description |
 | :--- | :--- | :--- |
@@ -25,12 +31,7 @@
 |price|string|price|
 |num|string|quantity|
 
-6. Example:
-```
-# request
-  POST https://api.bitc3.com/api/w/orders/depth/ETH_BTC
-  Headers: version:01
-```
+7. Response Example:
 ```
 # response
 {
@@ -40,14 +41,14 @@
   "data":[
   "buyOrderList": [
       {
-"price": "0.521743",
-"num": "1.946",
+      "price": "0.521743",
+      "num": "1.946",
       }
     ],
     "sellOrderList": [
       {
         "price": "1.539656",
-"num": "1.397",
+        "num": "1.397",
       }
     ]
   ]
