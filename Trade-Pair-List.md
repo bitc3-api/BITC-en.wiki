@@ -32,13 +32,17 @@
 | low24Hour| string | 24H minimum |
 | buyFee| String | Buying Rate |
 | minBuyFee| String | Minimum Buying Fee |
+| minTradeCap | String | Minimum order amount |
 | latestPriceUSD| String | Latest Deal (USD)|
 | latestPriceCNY| String | Latest Deal (RMB)|
 | currencyNames| String | Currency Pair Name |
-| high24Hour| string | 24H highest |
+| high24Hour| String | 24H highest |
+| minTradeNum|String |Minimum order quantity|
 | volume24Hour| String | 24H Volume |
+| minPrice | String | Minimum order price |
 | sellFee| String | Selling Rate |
-| minSellFee| String | Minimum Selling Fee |
+| minSellFee| int| Minimum Selling Fee |
+| currencyDigitalNum| int| The next single largest decimal digit|
 | volumeCoin24Hour| String | 24H Turnover |
 
 7.Response Example:
@@ -54,36 +58,44 @@
         "name": "USDT",
         "pair2List": [
           {
-            "latestPrice": "0.0",
-            "change24Hour": "0.0",
-            "low24Hour": "0.0",
-             "buyFee": "0.1",
-             "minBuyFee": "0.0",
-             "latestPriceUSD": "0.00",
-             "latestPriceCNY": "0.00",
-             "currencyNames": "ETH_USDT",
-             "high24Hour": "0.0",
-             "volume24Hour": "0.0",
-             "minSellFee": "0.0",
-             "sellFee": "0.1",
-             "volumeCoin24Hour": "0.0"
+              "latestPrice": "1.0246",
+              "change24Hour": "5023",
+              "low24Hour": "0.02",
+              "buyFee": 0.1,
+              "minBuyFee": 0,
+              "minTradeCap": "0.0001",
+              "latestPriceUSD": "1.0265",
+              "latestPriceCNY": "7.0183",
+              "currencyNames": "BLZ_USDT",
+              "high24Hour": "1.03",
+              "minTradeNum": "2.999",
+              "volume24Hour": "216288303.3726",
+              "minPrice": "0",
+              "minSellFee": 0,
+              "currencyDigitalNum": 4,
+              "sellFee": 0.1,
+              "volumeCoin24Hour": "216288303.3726"
           }
         ],
         "pairList": [
           {
-            "latestPrice": "1",
-            "change24Hour": "0",
-            "low24Hour": "1",
-            "buyFee": "0.2",
-            "minBuyFee": "0.0",
-            "latestPriceUSD": "0.00",
-            "latestPriceCNY": "0.00",
-            "currencyNames": "FUN_USDT",
-            "high24Hour": "1",
-            "volume24Hour": "0",
-            "minSellFee": "0.0",
-            "sellFee": "0.2",
-            "volumeCoin24Hour": "0"
+              "latestPrice": "1.0246",
+              "change24Hour": "5023",
+              "low24Hour": "0.02",
+              "buyFee": 0.1,
+              "minBuyFee": 0,
+              "minTradeCap": "0.0001",
+              "latestPriceUSD": "1.0265",
+              "latestPriceCNY": "7.0183",
+              "currencyNames": "FUN_USDT",
+              "high24Hour": "1.03",
+              "minTradeNum": "2.999",
+              "volume24Hour": "216288303.3726",
+              "minPrice": "0",
+              "minSellFee": 0,
+              "currencyDigitalNum": 4,
+              "sellFee": 0.1,
+              "volumeCoin24Hour": "216288303.3726"
           }
         ]
       }
@@ -131,25 +143,33 @@
 | currencyNames| String | Currency Pair Name |
 | latestPriceUSD| String | Latest Deal (USD)|
 | latestPriceCNY| String | Latest Deal (RMB)|
+| currencyDigitalNum| int| The next single largest decimal digit|
+| minTradeNum|String |Minimum order quantity|
+| minTradeCap | String | Minimum order amount |
+| minPrice | String | Minimum order price |
 
 7. Response Example:
 
 ```
 # response
 {
-  "success": true,
-  "ret": "200",
-  "msg": "Query succeeded",
-  "data": {
-    "latestPrice": "0.510166",
-    "change24Hour": "0.00",
-    "high24Hour": "0.510166",
-    "low24Hour": "0.510166",
-    "volume24Hour": "2.618",
-    "currencyNames": "ETH_BTC",
-    "latestPriceUSD": "4200.98",
-    "volumeCoin24Hour": "1.335615",
-    "latestPriceCNY": "28508.45"
-  }
+    "success": true,
+    "ret": "200",
+    "msg": "查询成功",
+    "data": {
+        "latestPrice": "1.0066",
+        "change24Hour": "4933",
+        "low24Hour": "0.02",
+        "minTradeCap": "0.0001",
+        "latestPriceUSD": "1.0085",
+        "latestPriceCNY": "6.8957",
+        "high24Hour": "1.03",
+        "currencyNames": "BLZ_USDT",
+        "minTradeNum": "2.999",
+        "volume24Hour": "216288305.873",
+        "minPrice": "0",
+        "currencyDigitalNum": 4,
+        "volumeCoin24Hour": "25999991.9111"
+    }
 }
 ```
