@@ -2,7 +2,7 @@
 
 1. Interface Description: Get real-time data of my delegate record
 
-2. Request address: /api/w/orders/depth/{symbol}
+2. Request address: /api/w/markets/depth/{symbol}
 
 3. Request Type: POST
 
@@ -15,7 +15,7 @@
 5. Request example
 ```
 # request
-  POST https://api.bitc3.com/api/w/orders/depth/ETH_BTC
+  POST https://api.bitc3.com/api/w/markets/depth/ETH_BTC
   Headers: version:01
 ```
 6. Return value description:
@@ -27,7 +27,7 @@
 | msg| string | prompt information|
 |addTime|string|transaction time|
 |buyOrderList|Array|Buy Buy|
-|sellOrderList|Array|Sell sell_|
+|sellOrderList|Array|Sell sell|
 |price|string|price|
 |num|string|quantity|
 
