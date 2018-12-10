@@ -2,7 +2,7 @@
 
 1. Interface Description: Get my latest transaction real-time data
 
-2. Request address: /api/01/w/markets/deals/{symbol}
+2. Request address: /api/w/markets/deals/{symbol}
 
 3. Request Type: POST
 
