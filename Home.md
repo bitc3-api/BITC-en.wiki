@@ -13,7 +13,7 @@ BITC provides users with a simple and powerful development tool to help users qu
   | :--- | :--- |
   | [POST /api/w/markets/quotes](Trade-Pair-List)|Search for market-related information|  
   | [POST /api/w/markets/quote](Trade-Pair-List)|Search for information about a currency in the market|  
-  | [POST /api/w/orders/depth/{symbol}](Order-Record)|Query market depth|
+  | [POST /api/w/markets/depth/{symbol}](Order-Record)|Query market depth|
   | [POST /api/01/w/markets/deals/{symbol}](Latest-Trade-Data)|Search for the latest transactions in the market|
   | [POST /api/w/markets/kLine](K-line-graph-data)|Query K-line data|
   | [POST /api/w/assets/coin](All-Coin-Assets)|Search for all assets in a Coin Wallet|
